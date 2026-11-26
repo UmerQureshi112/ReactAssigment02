@@ -9,7 +9,8 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist",
+    "surge": "vite build && surge dist umer-ra02-smit.surge.sh"
   },
   "dependencies": {
     "gh-pages": "^6.3.0",

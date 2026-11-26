@@ -6,7 +6,7 @@ const Studant = () => {
   let studantsObj = [
     {
       id: 1,
-      studantName: "Muhamad Umer",
+      studantName: "Muhamad umer",
       age: 18,
       course: "Web Development",
       city: "Karachi"  
@@ -16,7 +16,7 @@ const Studant = () => {
       id: 2,
       studantName: "Sara Ahmed",
       age: 20,
-      course: "Graphic Design",
+      course: "graphic design",
       city: "Lahore"  
     },
     
@@ -48,12 +48,11 @@ let random = ("#" + Math.floor(Math.random() * 16222215).toString(16))
   <div key={idx} className="box">
 
        <div className="profile">
-            <div className="circle" style={{backgroundColor: random}}>
-            
-              <h2>{item.studantName.split(" ").slice(0, 2).map((e)=>e[0].split('').join())}</h2>
+            <div className="circle" style={{backgroundColor: random}}>  
+           <h2>{item.studantName.split(" ").slice(0, 2).map((e)=>e[0].toUpperCase().split('').join())}</h2>
             </div>
     
-          <h2>{item.studantName}</h2>
+            <h2>{item.studantName}</h2>
           <p>{item.course}</p>
 
       </div>

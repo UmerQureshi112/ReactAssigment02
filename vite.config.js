@@ -3,6 +3,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/ReactAssigment02/",
+  base: "/",
   plugins: [react()],
 })
