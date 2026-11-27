@@ -6,7 +6,7 @@ const Studant = () => {
   let studantsObj = [
     {
       id: 1,
-      studantName: "Muhamad umer",
+      studantName: "Ali Khan",
       age: 18,
       course: "Web Development",
       city: "Karachi"  
